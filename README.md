@@ -1,3 +1,6 @@
+# Confluence는 내보내기 사전준비 필요
+내보내기는 space별로 내보내기 - html 전체 파일로 해서 다운로드 해 두어야 함.
+
 # dry-run
 python3 confluence2outline.py Confluence-space-export-015627_html.zip --dry-run out  
 cat out/_tree.txt                       # 페이지 계층 확인  
